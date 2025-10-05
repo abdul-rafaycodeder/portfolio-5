@@ -41,7 +41,7 @@ nav a {
   align-items: center;
   justify-content: space-between;
   padding: 60px 50px;
-  background: linear-gradient(to right, #000000, #6a655d);
+  background: linear-gradient(to right, #141b30, #141b30);
   color: rgb(247, 247, 247);
 }
 
@@ -172,4 +172,11 @@ h3{
 h4{
 
     text-align: center;
+}
+
+footer{
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(black);
 }

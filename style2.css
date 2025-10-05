@@ -84,3 +84,10 @@ body {
   background: #009051;
 }
 
+footer{
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(black);
+}
+
